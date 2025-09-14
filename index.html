@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundation - Helping Patients</title>
+    <link rel="stylesheet" href="styles/foundation_v1.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">FOUNDATION</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Helping patients <br> and hospitals</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed cursus ante dapibus diam.</p>
+            <button onclick="learnMore()"> <i class="fas fa-circle-info"></i> Learn More</button>
+        </div>
+        <div class="hero-img">
+            <img src="https://img.freepik.com/free-photo/smiling-doctor-with-elderly-patient_23-2147876090.jpg"
+                alt="Doctor and patient">
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="about">
+        <div class="about-text">
+            <h2>Who We Are</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.</p>
+            <button onclick="whoWeAre()"> <i class="fas fa-users"></i> Learn More</button>
+        </div>
+        <div class="about-img">
+            <img src="https://img.freepik.com/free-photo/portrait-smiling-doctor-consulting-patient_23-2147894154.jpg"
+                alt="Doctor with patient">
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="card-container">
+            <div class="card" onclick="patientCare()">
+                <i class="fas fa-user-nurse"></i>
+                <h3>Patient Care</h3>
+            </div>
+            <div class="card" onclick="medicalResearch()">
+                <i class="fas fa-flask"></i>
+                <h3>Medical Research</h3>
+            </div>
+            <div class="card" onclick="hospitalSupport()">
+                <i class="fas fa-hospital"></i>
+                <h3>Hospital Support</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Involved -->
+    <section class="involved">
+        <div class="involved-text">
+            <h2>Get Involved</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent libero sed cursus ante dapibus diam.
+            </p>
+            <button onclick="getInvolved()"> <i class="fas fa-hand-holding-heart"></i> Get Involved</button>
+        </div>
+        <div class="involved-img">
+            <img src="https://img.freepik.com/free-photo/closeup-hand-holding-blue-heart_23-2148196880.jpg"
+                alt="Heart help">
+        </div>
+    </section>
+
+    <script src="scripts/foundation_v1.js"></script>
+</body>
+
+</html>
